@@ -1,0 +1,398 @@
+
+/* =====================================
+   PAYMENT PAGE
+===================================== */
+
+.main-content {
+    background: #fff7f7;
+}
+
+.payment-container {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 0 25px 40px;
+}
+
+
+/* =====================================
+   PAGE HEADING
+===================================== */
+
+.payment-heading {
+    margin-bottom: 25px;
+}
+
+.payment-heading h1 {
+    font-size: 26px;
+    color: #1f2937;
+    margin-bottom: 8px;
+}
+
+.payment-heading p {
+    color: #6b7280;
+    font-size: 14px;
+}
+
+.back-link {
+    display: inline-block;
+    color: #dc2626;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.back-link:hover {
+    color: #b91c1c;
+}
+
+
+/* =====================================
+   BOOKING SUMMARY
+===================================== */
+
+.payment-card {
+    background: #ffffff;
+    border: 1px solid #fee2e2;
+    border-radius: 16px;
+    padding: 30px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+}
+
+.payment-card h2 {
+    font-size: 19px;
+    color: #1f2937;
+    margin-bottom: 15px;
+}
+
+.payment-info-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 13px 0;
+    border-bottom: 1px solid #f3f4f6;
+    font-size: 14px;
+}
+
+.payment-info-row span {
+    color: #6b7280;
+}
+
+.payment-info-row strong {
+    color: #1f2937;
+    text-align: right;
+}
+
+.payment-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-top: 8px;
+    padding-top: 18px;
+}
+
+.payment-total span {
+    font-size: 15px;
+    font-weight: 600;
+    color: #6b7280;
+}
+
+.payment-total strong {
+    color: #dc2626;
+    font-size: 21px;
+}
+
+
+/* =====================================
+   BANK INFORMATION
+===================================== */
+
+.bank-card {
+    background: #fff1f1;
+    border: 1px solid #fee2e2;
+    border-radius: 14px;
+    padding: 25px;
+    margin-bottom: 25px;
+}
+
+.bank-card-heading {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 20px;
+}
+
+.bank-icon {
+    width: 45px;
+    height: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #fee2e2;
+    color: #dc2626;
+    border-radius: 10px;
+    font-size: 22px;
+    flex-shrink: 0;
+}
+
+.bank-card-heading h2 {
+    font-size: 18px;
+    color: #1f2937;
+    margin-bottom: 5px;
+}
+
+.bank-card-heading p {
+    color: #6b7280;
+    font-size: 13px;
+}
+
+.bank-info-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 13px 0;
+    border-bottom: 1px solid #fecaca;
+    font-size: 14px;
+}
+
+.bank-info-row span {
+    color: #6b7280;
+}
+
+.bank-info-row strong {
+    color: #1f2937;
+    text-align: right;
+}
+
+.bank-note {
+    margin-top: 17px;
+    color: #b91c1c;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+
+/* =====================================
+   PAYMENT INSTRUCTIONS
+===================================== */
+
+.payment-instructions {
+    background: #ffffff;
+    border: 1px solid #fee2e2;
+    border-radius: 14px;
+    padding: 25px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03);
+    text-align: left;
+}
+
+.payment-instructions h2 {
+    font-size: 18px;
+    color: #1f2937;
+    margin-bottom: 16px;
+    text-align: left;
+}
+
+.payment-instructions ol {
+    padding-left: 22px;
+    margin: 0;
+    text-align: left;
+    list-style-position: outside;
+}
+
+.payment-instructions li {
+    display: list-item;
+    color: #6b7280;
+    font-size: 13px;
+    line-height: 1.8;
+    padding-left: 5px;
+    margin-bottom: 8px;
+    text-align: left;
+}
+
+.payment-instructions li:last-child {
+    margin-bottom: 0;
+}
+
+
+/* =====================================
+   PAYMENT FORM
+===================================== */
+
+.payment-form {
+    background: #ffffff;
+    border: 1px solid #fee2e2;
+    border-radius: 14px;
+    padding: 25px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03);
+}
+
+
+/* UPLOAD PAYMENT PROOF */
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    margin-bottom: 22px;
+    text-align: left;
+}
+
+.form-group label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #374151;
+}
+
+.form-group input[type="file"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #e5e7eb;
+    border-radius: 9px;
+    background: #ffffff;
+    font-size: 13px;
+    box-sizing: border-box;
+    cursor: pointer;
+}
+
+.form-group input[type="file"]:hover {
+    border-color: #dc2626;
+}
+
+.form-group input[type="file"]:focus {
+    outline: none;
+    border-color: #dc2626;
+}
+
+.form-group small {
+    color: #9ca3af;
+    font-size: 12px;
+}
+
+.error-message {
+    color: #dc2626;
+    font-size: 12px;
+}
+
+
+/* SUBMIT PAYMENT BUTTON */
+
+.btn-confirm-payment {
+    width: 100%;
+    padding: 15px;
+    background: #dc2626;
+    color: #ffffff;
+    border: none;
+    border-radius: 9px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-confirm-payment:hover {
+    background: #b91c1c;
+}
+
+
+/* PAYMENT REMINDER */
+
+.payment-reminder {
+    color: #9ca3af;
+    font-size: 12px;
+    line-height: 1.6;
+    margin: 13px 0 18px;
+}
+
+
+/* BACK LINK */
+
+.payment-back-link {
+    display: inline-block;
+    color: #6b7280;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.payment-back-link:hover {
+    color: #dc2626;
+}
+
+
+/* =====================================
+   RESPONSIVE TABLET
+===================================== */
+
+@media (max-width: 768px) {
+
+    .payment-container {
+        padding: 0 18px 30px;
+        margin-top: 20px;
+    }
+
+    .payment-card,
+    .bank-card,
+    .payment-instructions,
+    .payment-form {
+        padding: 20px;
+    }
+
+    .payment-info-row,
+    .bank-info-row {
+        font-size: 13px;
+    }
+
+    .payment-total strong {
+        font-size: 18px;
+    }
+
+}
+
+
+/* =====================================
+   RESPONSIVE MOBILE
+===================================== */
+
+@media (max-width: 480px) {
+
+    .payment-container {
+        padding: 0 14px 25px;
+    }
+
+    .payment-heading h1 {
+        font-size: 22px;
+    }
+
+    .payment-card,
+    .bank-card,
+    .payment-instructions,
+    .payment-form {
+        padding: 17px;
+    }
+
+    .payment-info-row,
+    .bank-info-row {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .payment-info-row strong,
+    .bank-info-row strong {
+        text-align: left;
+    }
+
+    .payment-total strong {
+        font-size: 17px;
+    }
+
+    .payment-instructions li {
+        font-size: 12px;
+    }
+
+}
