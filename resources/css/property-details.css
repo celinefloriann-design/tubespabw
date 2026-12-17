@@ -1,0 +1,656 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #fef2f2;
+    color: #1f2937;
+}
+
+.details-container {
+    min-height: 100vh;
+}
+
+/* HEADER */
+
+.details-header {
+    background: #ffffff;
+    padding: 20px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #fee2e2;
+}
+
+.brand {
+    font-size: 27px;
+    font-weight: bold;
+    color: #dc2626;
+    text-decoration: none;
+}
+
+.brand span {
+    color: #991b1b;
+}
+
+.back-button {
+    color: #dc2626;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.back-button:hover {
+    color: #991b1b;
+}
+
+/* MAIN CONTENT */
+
+.details-content {
+    max-width: 1150px;
+    width: 90%;
+    margin: 35px auto;
+}
+
+.breadcrumb {
+    display: flex;
+    gap: 10px;
+    color: #9ca3af;
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+.breadcrumb a {
+    color: #dc2626;
+    text-decoration: none;
+}
+
+/* PROPERTY INFORMATION */
+
+.property-section {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 30px;
+    margin-bottom: 25px;
+}
+
+.property-image {
+    min-height: 350px;
+    background: linear-gradient(135deg, #fee2e2, #fecaca);
+    border-radius: 16px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.image-placeholder {
+    font-size: 48px;
+    font-weight: bold;
+    color: #dc2626;
+    opacity: 0.7;
+}
+
+.property-type {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background: white;
+    color: #dc2626;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.property-information {
+    background: white;
+    border: 1px solid #fee2e2;
+    border-radius: 16px;
+    padding: 30px;
+}
+
+.availability {
+    display: inline-block;
+    background: #f0fdf4;
+    color: #15803d;
+    padding: 7px 13px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 18px;
+}
+
+.property-information h1 {
+    font-size: 27px;
+    margin-bottom: 12px;
+}
+
+.property-location {
+    color: #6b7280;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.property-price {
+    display: flex;
+    align-items: baseline;
+    gap: 7px;
+    margin-bottom: 22px;
+}
+
+.property-price strong {
+    color: #dc2626;
+    font-size: 25px;
+}
+
+.property-price span {
+    color: #9ca3af;
+    font-size: 13px;
+}
+
+.information-divider {
+    height: 1px;
+    background: #fee2e2;
+    margin: 20px 0;
+}
+
+.information-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    margin-bottom: 17px;
+}
+
+.information-row span {
+    color: #6b7280;
+}
+
+/* CONTENT CARDS */
+
+.content-card {
+    background: white;
+    border: 1px solid #fee2e2;
+    border-radius: 16px;
+    padding: 30px;
+    margin-bottom: 25px;
+}
+
+.section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.section-heading h2 {
+    font-size: 21px;
+    margin-bottom: 7px;
+}
+
+.section-heading p {
+    font-size: 13px;
+    color: #9ca3af;
+}
+
+.description {
+    color: #6b7280;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.room-count {
+    background: #fef2f2;
+    color: #dc2626;
+    padding: 8px 13px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* ROOMS */
+
+.room-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.room-card {
+    border: 1px solid #fee2e2;
+    border-radius: 13px;
+    overflow: hidden;
+    background: white;
+}
+
+.room-image {
+    height: 165px;
+    background: linear-gradient(135deg, #fee2e2, #fecaca);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #dc2626;
+    font-size: 22px;
+    font-weight: bold;
+    position: relative;
+}
+
+.room-status {
+    position: absolute;
+    top: 13px;
+    right: 13px;
+    padding: 6px 10px;
+    border-radius: 20px;
+    background: #f0fdf4;
+    color: #15803d;
+    font-size: 11px;
+}
+
+.room-status.booked {
+    background: #f3f4f6;
+    color: #6b7280;
+}
+
+.room-information {
+    padding: 18px;
+}
+
+.room-information h3 {
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.room-size {
+    font-size: 13px;
+    color: #9ca3af;
+    margin-bottom: 14px;
+}
+
+.room-facilities {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+    margin-bottom: 18px;
+}
+
+.room-facilities span {
+    background: #fef2f2;
+    color: #b91c1c;
+    padding: 6px 9px;
+    border-radius: 5px;
+    font-size: 11px;
+}
+
+.room-bottom {
+    border-top: 1px solid #fee2e2;
+    padding-top: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.room-price strong {
+    display: block;
+    font-size: 15px;
+    color: #dc2626;
+}
+
+.room-price small {
+    color: #9ca3af;
+    font-size: 11px;
+}
+
+.select-button {
+    border: none;
+    background: #dc2626;
+    color: white;
+    padding: 9px 12px;
+    border-radius: 7px;
+    font-size: 11px;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.select-button:hover {
+    background: #b91c1c;
+}
+
+.select-button.disabled {
+    background: #e5e7eb;
+    color: #6b7280;
+    cursor: not-allowed;
+}
+
+/* REVIEWS */
+
+.review-summary {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    background: #fef2f2;
+    border-radius: 12px;
+    padding: 22px;
+    margin-bottom: 25px;
+}
+
+.rating-number {
+    text-align: center;
+    min-width: 110px;
+}
+
+.rating-number strong {
+    font-size: 38px;
+    color: #dc2626;
+}
+
+.stars,
+.review-stars {
+    color: #f59e0b;
+    letter-spacing: 2px;
+}
+
+.rating-number small {
+    display: block;
+    color: #9ca3af;
+    font-size: 11px;
+    margin-top: 5px;
+}
+
+.rating-description h3 {
+    font-size: 16px;
+    margin-bottom: 7px;
+}
+
+.rating-description p {
+    font-size: 13px;
+    color: #6b7280;
+    line-height: 1.6;
+}
+
+.review-item {
+    display: flex;
+    gap: 15px;
+    padding: 22px 0;
+    border-bottom: 1px solid #fee2e2;
+}
+
+.review-item:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.review-avatar {
+    width: 42px;
+    height: 42px;
+    min-width: 42px;
+    border-radius: 50%;
+    background: #fee2e2;
+    color: #dc2626;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+.review-content {
+    flex: 1;
+}
+
+.review-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.review-top h3 {
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.review-top small {
+    color: #9ca3af;
+    font-size: 11px;
+}
+
+.review-stars {
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+.review-content p {
+    color: #6b7280;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* HONEST REVIEW FORM */
+
+.write-review {
+    background: #fffafa;
+    border: 1px solid #fee2e2;
+    border-radius: 12px;
+    padding: 22px;
+    margin-bottom: 25px;
+}
+
+.write-review h3 {
+    font-size: 17px;
+    margin-bottom: 7px;
+}
+
+.write-review > p {
+    color: #9ca3af;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.review-form {
+    padding: 20px 0;
+    border-top: 1px solid #fee2e2;
+}
+
+.review-booking-info {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin-bottom: 18px;
+}
+
+.review-booking-info strong {
+    font-size: 14px;
+}
+
+.review-booking-info small {
+    color: #9ca3af;
+    font-size: 12px;
+}
+
+.form-group {
+    margin-bottom: 17px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #fecaca;
+    border-radius: 8px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+    color: #1f2937;
+    background: #ffffff;
+    outline: none;
+}
+
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #dc2626;
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 110px;
+    line-height: 1.6;
+}
+
+.submit-review-button {
+    border: none;
+    background: #dc2626;
+    color: white;
+    padding: 11px 20px;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.submit-review-button:hover {
+    background: #b91c1c;
+}
+
+.review-message {
+    padding: 13px 16px;
+    border-radius: 8px;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.review-message.success {
+    background: #f0fdf4;
+    color: #15803d;
+    border: 1px solid #bbf7d0;
+}
+
+.review-message.error {
+    background: #fef2f2;
+    color: #b91c1c;
+    border: 1px solid #fecaca;
+}
+
+.review-message ul {
+    padding-left: 18px;
+}
+
+.empty-reviews {
+    text-align: center;
+    padding: 30px 15px;
+}
+
+.empty-reviews h3 {
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.empty-reviews p {
+    color: #9ca3af;
+    font-size: 13px;
+}
+
+/* BOTTOM NAVIGATION */
+
+.bottom-navigation {
+    margin: 30px 0 45px;
+}
+
+.bottom-navigation a {
+    color: #dc2626;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.bottom-navigation a:hover {
+    color: #991b1b;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 850px) {
+    .property-section {
+        grid-template-columns: 1fr;
+    }
+
+    .room-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .details-header {
+        padding: 18px 5%;
+    }
+
+    .brand {
+        font-size: 23px;
+    }
+
+    .back-button {
+        font-size: 12px;
+    }
+
+    .details-content {
+        width: 92%;
+        margin-top: 25px;
+    }
+
+    .property-image {
+        min-height: 230px;
+    }
+
+    .property-information,
+    .content-card {
+        padding: 22px;
+    }
+
+    .property-information h1 {
+        font-size: 23px;
+    }
+
+    .room-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .review-summary {
+        align-items: flex-start;
+        gap: 15px;
+        padding: 17px;
+    }
+
+    .rating-number {
+        min-width: 85px;
+    }
+
+    .rating-number strong {
+        font-size: 30px;
+    }
+
+    .review-top {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .write-review {
+        padding: 17px;
+    }
+
+    .submit-review-button {
+        width: 100%;
+    }
+}

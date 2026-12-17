@@ -1,0 +1,509 @@
+
+/* PAGE INTRO */
+
+.booking-intro {
+    background: linear-gradient(120deg, #dc2626, #b91c1c);
+    border-radius: 16px;
+    padding: 30px 35px;
+    color: #ffffff;
+    margin-bottom: 30px;
+}
+
+.booking-intro h1 {
+    font-size: 26px;
+    margin-bottom: 9px;
+}
+
+.booking-intro p {
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+
+/* ALERT */
+
+.alert-success,
+.alert-error {
+    padding: 14px 18px;
+    border-radius: 9px;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+.alert-success {
+    background: #dcfce7;
+    color: #166534;
+    border: 1px solid #bbf7d0;
+}
+
+.alert-error {
+    background: #fee2e2;
+    color: #991b1b;
+    border: 1px solid #fecaca;
+}
+
+
+/* CONTENT SECTION */
+
+.content-section {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 14px;
+    margin-bottom: 25px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 22px;
+}
+
+.section-heading h2 {
+    font-size: 19px;
+    color: #1f2937;
+    margin-bottom: 5px;
+}
+
+.section-heading p {
+    color: #9ca3af;
+    font-size: 13px;
+}
+
+
+/* BOOKING CARD */
+
+.booking-card {
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 22px;
+    margin-bottom: 18px;
+    background: #ffffff;
+}
+
+.booking-card:last-child {
+    margin-bottom: 0;
+}
+
+.booking-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+.booking-top h3 {
+    font-size: 17px;
+    color: #1f2937;
+    margin-bottom: 6px;
+}
+
+.booking-top p {
+    font-size: 13px;
+    color: #9ca3af;
+}
+
+
+/* STATUS BADGE */
+
+.status-badge {
+    padding: 7px 13px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: capitalize;
+    white-space: nowrap;
+}
+
+.status-pending {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.status-confirmed {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.status-cancelled {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.status-paid {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+
+/* BOOKING DETAILS */
+
+.booking-details {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    padding: 18px 0;
+    border-top: 1px solid #f3f4f6;
+    border-bottom: 1px solid #f3f4f6;
+}
+
+.booking-details div {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.booking-details span {
+    color: #9ca3af;
+    font-size: 12px;
+}
+
+.booking-details strong {
+    color: #374151;
+    font-size: 13px;
+}
+
+
+/* TOTAL PRICE */
+
+.booking-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 18px;
+}
+
+.booking-total span {
+    font-size: 13px;
+    color: #6b7280;
+}
+
+.booking-total strong {
+    font-size: 18px;
+    color: #dc2626;
+}
+
+
+/* BOOKING ACTIONS */
+
+.booking-actions {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    align-items: start;
+    margin-top: 22px;
+}
+
+.booking-actions form,
+.booking-actions .edit-booking {
+    width: 100%;
+    min-width: 0;
+    margin: 0;
+}
+
+.booking-actions form button,
+.booking-actions > a,
+.booking-actions > details > summary,
+.booking-actions > span {
+    width: 100%;
+    min-height: 44px;
+    box-sizing: border-box;
+}
+
+
+/* BUTTON BASE */
+
+.btn-edit,
+.btn-cancel,
+.btn-pay-now,
+.btn-remove {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 11px 14px;
+    min-height: 44px;
+    box-sizing: border-box;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+
+/* EDIT BUTTON */
+
+.btn-edit {
+    background: #ffffff;
+    color: #dc2626;
+    border: 1px solid #dc2626;
+    list-style: none;
+}
+
+.btn-edit::-webkit-details-marker {
+    display: none;
+}
+
+.btn-edit:hover {
+    background: #fef2f2;
+}
+
+
+/* CANCEL BUTTON */
+
+.btn-cancel {
+    background: #ffffff;
+    color: #dc2626;
+    border: 1px solid #dc2626;
+    opacity: 1;
+}
+
+.btn-cancel:hover:not(:disabled) {
+    background: #fef2f2;
+}
+
+/* Hanya pudar jika sudah Paid */
+.btn-cancel:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+
+/* PAY NOW BUTTON */
+
+.btn-pay-now {
+    background: #dc2626;
+    color: #ffffff;
+    border: 1px solid #dc2626;
+}
+
+.btn-pay-now:hover {
+    background: #b91c1c;
+}
+
+
+/* REMOVE BUTTON */
+
+.btn-remove {
+    background: #f3f4f6;
+    color: #374151;
+    border: 1px solid #e5e7eb;
+}
+
+.btn-remove:hover {
+    background: #e5e7eb;
+}
+
+
+/* EDIT FORM */
+
+.edit-booking {
+    position: relative;
+}
+
+.edit-form {
+    margin-top: 12px;
+    padding: 18px;
+    background: #f9fafb;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+}
+
+.edit-form h4 {
+    font-size: 15px;
+    margin-bottom: 15px;
+    color: #1f2937;
+}
+
+.edit-form label {
+    display: block;
+    font-size: 13px;
+    color: #4b5563;
+    margin-bottom: 7px;
+}
+
+.edit-form input,
+.edit-form select {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 11px;
+    margin-bottom: 14px;
+    border: 1px solid #d1d5db;
+    border-radius: 7px;
+    font-family: inherit;
+    font-size: 13px;
+}
+
+.btn-save {
+    width: 100%;
+    padding: 11px;
+    border: none;
+    border-radius: 7px;
+    background: #dc2626;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-save:hover {
+    background: #b91c1c;
+}
+
+
+/* PAYMENT STATUS */
+
+.payment-status {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    min-height: 44px;
+    box-sizing: border-box;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.payment-status.paid {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.payment-status.waiting {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.payment-rejected {
+    grid-column: 1 / -1;
+    font-size: 12px;
+    color: #dc2626;
+    margin-top: 2px;
+}
+
+
+/* PAYMENT PROOF */
+
+.payment-proof {
+    margin-top: 20px;
+}
+
+.payment-proof img {
+    width: 100%;
+    max-width: 280px;
+    max-height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 1px solid #e5e7eb;
+    cursor: pointer;
+}
+
+.payment-proof p {
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+
+/* EMPTY STATE */
+
+.empty-state {
+    text-align: center;
+    padding: 45px 20px;
+    border: 1px dashed #d1d5db;
+    border-radius: 12px;
+    background: #fafafa;
+}
+
+.empty-state h3 {
+    font-size: 17px;
+    color: #374151;
+    margin-bottom: 8px;
+}
+
+.empty-state p {
+    font-size: 13px;
+    color: #9ca3af;
+    margin-bottom: 18px;
+}
+
+.btn-browse {
+    display: inline-block;
+    padding: 11px 20px;
+    background: #dc2626;
+    color: #ffffff;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.btn-browse:hover {
+    background: #b91c1c;
+}
+
+
+/* PAYMENT HISTORY */
+
+.payment-section {
+    margin-bottom: 30px;
+}
+
+.payment-empty {
+    padding: 35px 20px;
+}
+
+
+/* TABLET */
+
+@media (max-width: 900px) {
+    .booking-details {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    .booking-intro {
+        padding: 24px;
+    }
+
+    .content-section {
+        padding: 18px;
+    }
+
+    .booking-card {
+        padding: 17px;
+    }
+
+    .booking-top {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .booking-details {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .booking-actions {
+        grid-template-columns: 1fr;
+    }
+
+    .booking-actions form,
+    .booking-actions .edit-booking {
+        width: 100%;
+    }
+
+    .booking-total strong {
+        font-size: 16px;
+    }
+}
